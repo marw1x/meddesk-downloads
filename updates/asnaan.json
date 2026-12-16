@@ -1,4 +1,4 @@
 {
- "payload": "{\"product\":\"asnaan\",\"date\":\"2026-10-18T20:38:52.202Z\",\"win\":{\"version\":\"1.2.7\",\"file\":\"Asnaan-Setup-1.2.7.exe\",\"sha512\":\"Lb28NmIP78cwNQ5LjWK7KmHctc+sNoO06tdo6hps4HbEB2EQkFimjX1j35OldTXeQc8ZoA0KG4b9MrsAPdB9Sw==\",\"size\":103399224,\"minHost\":\"1.2.0\"},\"android\":{\"version\":\"1.2.7\",\"file\":\"Asnaan-1.2.7.apk\",\"sha512\":\"3IXntgx0RkJaShYGUsznzVldED/WyEMStOMbRukcPwZpVL3vUhf0KOmPiaFyNGmpoVj2mq27VlkZIZqw+ytaxg==\",\"md5\":\"87d741c0abb6320c76191abbce8d7217\",\"size\":87551485,\"minHost\":\"1.2.0\"}}",
- "sig": "MEUCIQDQsWYay6hzh0akxDnKEso/xmqekOOTQWoOD89jx6vBtwIgEsTMrQhJAwQtXIOto8Vf1bxUZKi/HFtTD1EKTMbruq0="
+ "payload": "{\"product\":\"asnaan\",\"date\":\"2026-12-16T13:26:59.422Z\",\"win\":{\"version\":\"1.2.9\",\"file\":\"Asnaan-Setup-1.2.9.exe\",\"sha512\":\"HiN4atmv+QY/bBaF3rIHeDLkKpEQNNGVkRU/UUpBNT3TO1Sg7yJnjZcNalC3GPoFzzICrAwBInx9S4lMV4xT+g==\",\"size\":103409302,\"minHost\":\"1.2.9\"},\"android\":{\"version\":\"1.2.9\",\"file\":\"Asnaan-1.2.9.apk\",\"sha512\":\"PhtKpeZal8rEPUMFr9s+ZQ6NHtzjUb+FUS5ikpNPyX+YGFhTxMPuamnr6QdHsZkLyrzhJ6TwqLOTcxfEmnEGjQ==\",\"md5\":\"b31021fc3957c895606ab2a2cab25afc\",\"size\":87626913,\"minHost\":\"1.2.9\"}}",
+ "sig": "MEQCIHQuHxVGD2dnNzdEITxiaTBd+k9q1JzKfXaimxqZ3MclAiA4R4ZojpYhg5XNbqbWGps4LygLll1wsZfmuUaBMcyztA=="
 }
