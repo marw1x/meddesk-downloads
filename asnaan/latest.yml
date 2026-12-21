@@ -1,8 +1,8 @@
-version: 1.2.9
+version: 1.2.10
 files:
-  - url: Asnaan-Setup-1.2.9.exe
-    sha512: HiN4atmv+QY/bBaF3rIHeDLkKpEQNNGVkRU/UUpBNT3TO1Sg7yJnjZcNalC3GPoFzzICrAwBInx9S4lMV4xT+g==
-    size: 103409302
-path: Asnaan-Setup-1.2.9.exe
-sha512: HiN4atmv+QY/bBaF3rIHeDLkKpEQNNGVkRU/UUpBNT3TO1Sg7yJnjZcNalC3GPoFzzICrAwBInx9S4lMV4xT+g==
-releaseDate: '2026-12-16T13:26:59.422Z'
+  - url: Asnaan-Setup-1.2.10.exe
+    sha512: mGxadAHC4WiioNrkmrqpjOMAXjR/KpoTIDMv8hjpDajMZZJ8IHCQDgYGc8CIUGyNA4nbFzVg8h+aHNry/4dIlg==
+    size: 103412443
+path: Asnaan-Setup-1.2.10.exe
+sha512: mGxadAHC4WiioNrkmrqpjOMAXjR/KpoTIDMv8hjpDajMZZJ8IHCQDgYGc8CIUGyNA4nbFzVg8h+aHNry/4dIlg==
+releaseDate: '2026-12-21T11:22:15.106Z'
